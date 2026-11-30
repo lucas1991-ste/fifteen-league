@@ -1,7 +1,7 @@
 {
   "format": "fifteen-league-cards",
   "version": 1,
-  "exportedAt": "2026-11-23T13:55:15",
+  "exportedAt": "2026-11-30T14:47:14",
   "cards": [
     {
       "name": "Pelé",
@@ -38,6 +38,24 @@
       "nation": "Argentina",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/981778.png"
+    },
+    {
+      "name": "Ronaldo",
+      "rating": 95,
+      "pos": "ST",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033316.png"
+    },
+    {
+      "name": "Ronaldo",
+      "rating": 95,
+      "pos": "ST",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033318.png"
     },
     {
       "name": "Ronaldo",
@@ -92,6 +110,24 @@
       "nation": "United States",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033130.png"
+    },
+    {
+      "name": "Garrincha",
+      "rating": 94,
+      "pos": "RW",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033298.png"
+    },
+    {
+      "name": "Garrincha",
+      "rating": 94,
+      "pos": "RW",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033320.png"
     },
     {
       "name": "Garrincha",
@@ -488,6 +524,132 @@
       "nation": "Spain",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033118.png"
+    },
+    {
+      "name": "Sawa",
+      "rating": 92,
+      "pos": "CM",
+      "club": "",
+      "nation": "Japan",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033330.png"
+    },
+    {
+      "name": "Carlos Alberto",
+      "rating": 92,
+      "pos": "RB",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033309.png"
+    },
+    {
+      "name": "Ibrahimović",
+      "rating": 92,
+      "pos": "ST",
+      "club": "",
+      "nation": "Sweden",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033350.png"
+    },
+    {
+      "name": "Carlos Alberto",
+      "rating": 92,
+      "pos": "RB",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033326.png"
+    },
+    {
+      "name": "Ibrahimović",
+      "rating": 92,
+      "pos": "ST",
+      "club": "",
+      "nation": "Sweden",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033348.png"
+    },
+    {
+      "name": "Kahn",
+      "rating": 92,
+      "pos": "GK",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033324.png"
+    },
+    {
+      "name": "Kahn",
+      "rating": 92,
+      "pos": "GK",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033307.png"
+    },
+    {
+      "name": "Vitinha",
+      "rating": 92,
+      "pos": "CM",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033432.png"
+    },
+    {
+      "name": "Baggio",
+      "rating": 92,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033354.png"
+    },
+    {
+      "name": "Sawa",
+      "rating": 92,
+      "pos": "CM",
+      "club": "",
+      "nation": "Japan",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033323.png"
+    },
+    {
+      "name": "Seger",
+      "rating": 92,
+      "pos": "CM",
+      "club": "",
+      "nation": "Sweden",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033287.png"
+    },
+    {
+      "name": "Lamine Yamal",
+      "rating": 92,
+      "pos": "RW",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033289.png"
+    },
+    {
+      "name": "Vitinha",
+      "rating": 92,
+      "pos": "CM",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033314.png"
+    },
+    {
+      "name": "Haaland",
+      "rating": 92,
+      "pos": "ST",
+      "club": "",
+      "nation": "Norway",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033286.png"
     },
     {
       "name": "Eusébio",
@@ -1064,6 +1226,114 @@
       "nation": "England",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033145.png"
+    },
+    {
+      "name": "Emilio Butragueño",
+      "rating": 91,
+      "pos": "ST",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033321.png"
+    },
+    {
+      "name": "Claudia Pina",
+      "rating": 91,
+      "pos": "LW",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033333.png"
+    },
+    {
+      "name": "Emilio Butragueño",
+      "rating": 91,
+      "pos": "ST",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033329.png"
+    },
+    {
+      "name": "Gabriel",
+      "rating": 91,
+      "pos": "CB",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033304.png"
+    },
+    {
+      "name": "Gabriel",
+      "rating": 91,
+      "pos": "CB",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033302.png"
+    },
+    {
+      "name": "Rivellino",
+      "rating": 91,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033319.png"
+    },
+    {
+      "name": "Pedri",
+      "rating": 91,
+      "pos": "CM",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033266.png"
+    },
+    {
+      "name": "Pedri",
+      "rating": 91,
+      "pos": "CM",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033291.png"
+    },
+    {
+      "name": "Pedri",
+      "rating": 91,
+      "pos": "CM",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033433.png"
+    },
+    {
+      "name": "Rivellino",
+      "rating": 91,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033328.png"
+    },
+    {
+      "name": "Pedri",
+      "rating": 91,
+      "pos": "CM",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033394.png"
+    },
+    {
+      "name": "Claudia Pina",
+      "rating": 91,
+      "pos": "LW",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033322.png"
     },
     {
       "name": "Pedri",
@@ -1955,6 +2225,195 @@
       "nation": "Portugal",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033137.png"
+    },
+    {
+      "name": "van Dijk",
+      "rating": 90,
+      "pos": "CB",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033358.png"
+    },
+    {
+      "name": "Vini Jr.",
+      "rating": 90,
+      "pos": "LW",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033295.png"
+    },
+    {
+      "name": "Chiellini",
+      "rating": 90,
+      "pos": "CB",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033431.png"
+    },
+    {
+      "name": "Yıldız",
+      "rating": 90,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Türkiye",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033346.png"
+    },
+    {
+      "name": "Cantona",
+      "rating": 90,
+      "pos": "ST",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033425.png"
+    },
+    {
+      "name": "Chiellini",
+      "rating": 90,
+      "pos": "CB",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033317.png"
+    },
+    {
+      "name": "Vini Jr.",
+      "rating": 90,
+      "pos": "LW",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033311.png"
+    },
+    {
+      "name": "Lahm",
+      "rating": 90,
+      "pos": "RB",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033443.png"
+    },
+    {
+      "name": "Salah",
+      "rating": 90,
+      "pos": "RM",
+      "club": "",
+      "nation": "Egypt",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033427.png"
+    },
+    {
+      "name": "Yıldız",
+      "rating": 90,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Türkiye",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033334.png"
+    },
+    {
+      "name": "Nedvěd",
+      "rating": 90,
+      "pos": "LM",
+      "club": "",
+      "nation": "Czech Republic",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033315.png"
+    },
+    {
+      "name": "Graham Hansen",
+      "rating": 90,
+      "pos": "RW",
+      "club": "",
+      "nation": "Norway",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033293.png"
+    },
+    {
+      "name": "van Dijk",
+      "rating": 90,
+      "pos": "CB",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033430.png"
+    },
+    {
+      "name": "Mariona",
+      "rating": 90,
+      "pos": "CM",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033292.png"
+    },
+    {
+      "name": "de Jong",
+      "rating": 90,
+      "pos": "CM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033336.png"
+    },
+    {
+      "name": "de Jong",
+      "rating": 90,
+      "pos": "CM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033335.png"
+    },
+    {
+      "name": "Blanc",
+      "rating": 90,
+      "pos": "CDM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033369.png"
+    },
+    {
+      "name": "Cantona",
+      "rating": 90,
+      "pos": "ST",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033327.png"
+    },
+    {
+      "name": "Nedvěd",
+      "rating": 90,
+      "pos": "LM",
+      "club": "",
+      "nation": "Czech Republic",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033325.png"
+    },
+    {
+      "name": "Salah",
+      "rating": 90,
+      "pos": "RM",
+      "club": "",
+      "nation": "Egypt",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033370.png"
+    },
+    {
+      "name": "Blanc",
+      "rating": 90,
+      "pos": "CDM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033356.png"
     },
     {
       "name": "Sánchez",
@@ -3359,6 +3818,114 @@
       "nation": "Germany",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033151.png"
+    },
+    {
+      "name": "Khusanov",
+      "rating": 89,
+      "pos": "CB",
+      "club": "",
+      "nation": "Uzbekistan",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033313.png"
+    },
+    {
+      "name": "Estêvão",
+      "rating": 89,
+      "pos": "RM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033339.png"
+    },
+    {
+      "name": "Cha Bum Kun",
+      "rating": 89,
+      "pos": "ST",
+      "club": "",
+      "nation": "Korea Republic",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033372.png"
+    },
+    {
+      "name": "Bacha",
+      "rating": 89,
+      "pos": "LB",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033376.png"
+    },
+    {
+      "name": "Cha Bum Kun",
+      "rating": 89,
+      "pos": "ST",
+      "club": "",
+      "nation": "Korea Republic",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033368.png"
+    },
+    {
+      "name": "Khusanov",
+      "rating": 89,
+      "pos": "CB",
+      "club": "",
+      "nation": "Uzbekistan",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033306.png"
+    },
+    {
+      "name": "Estêvão",
+      "rating": 89,
+      "pos": "RM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033429.png"
+    },
+    {
+      "name": "Fernández",
+      "rating": 89,
+      "pos": "CM",
+      "club": "",
+      "nation": "Argentina",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033375.png"
+    },
+    {
+      "name": "Fernández",
+      "rating": 89,
+      "pos": "CM",
+      "club": "",
+      "nation": "Argentina",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033363.png"
+    },
+    {
+      "name": "Isak",
+      "rating": 89,
+      "pos": "ST",
+      "club": "",
+      "nation": "Sweden",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033441.png"
+    },
+    {
+      "name": "Isak",
+      "rating": 89,
+      "pos": "ST",
+      "club": "",
+      "nation": "Sweden",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033445.png"
+    },
+    {
+      "name": "Bacha",
+      "rating": 89,
+      "pos": "LB",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033367.png"
     },
     {
       "name": "Marquinhos",
@@ -5224,6 +5791,141 @@
       "img": "https://assets.futgenie.gg/cards/1033150.png"
     },
     {
+      "name": "Oberdorf",
+      "rating": 88,
+      "pos": "CDM",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033351.png"
+    },
+    {
+      "name": "Kelly",
+      "rating": 88,
+      "pos": "RM",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033361.png"
+    },
+    {
+      "name": "Álvaro Carreras",
+      "rating": 88,
+      "pos": "LB",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033296.png"
+    },
+    {
+      "name": "Bussy",
+      "rating": 88,
+      "pos": "LW",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033341.png"
+    },
+    {
+      "name": "Álvaro Carreras",
+      "rating": 88,
+      "pos": "LB",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033300.png"
+    },
+    {
+      "name": "Quiñones",
+      "rating": 88,
+      "pos": "ST",
+      "club": "",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033355.png"
+    },
+    {
+      "name": "Quiñones",
+      "rating": 88,
+      "pos": "ST",
+      "club": "",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033364.png"
+    },
+    {
+      "name": "Alvarez",
+      "rating": 88,
+      "pos": "ST",
+      "club": "",
+      "nation": "Argentina",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033345.png"
+    },
+    {
+      "name": "Cherki",
+      "rating": 88,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033424.png"
+    },
+    {
+      "name": "Mateo",
+      "rating": 88,
+      "pos": "ST",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033360.png"
+    },
+    {
+      "name": "Tillman",
+      "rating": 88,
+      "pos": "CAM",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033347.png"
+    },
+    {
+      "name": "Tillman",
+      "rating": 88,
+      "pos": "CAM",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033332.png"
+    },
+    {
+      "name": "Oberdorf",
+      "rating": 88,
+      "pos": "CDM",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033366.png"
+    },
+    {
+      "name": "Mateo",
+      "rating": 88,
+      "pos": "ST",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033428.png"
+    },
+    {
+      "name": "Bussy",
+      "rating": 88,
+      "pos": "LW",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033312.png"
+    },
+    {
       "name": "Jacobo Ramón",
       "rating": 87,
       "pos": "CB",
@@ -6680,6 +7382,186 @@
       "nation": "Netherlands",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033159.png"
+    },
+    {
+      "name": "Berardi",
+      "rating": 87,
+      "pos": "RW",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033338.png"
+    },
+    {
+      "name": "Leroy Sané",
+      "rating": 87,
+      "pos": "RM",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033342.png"
+    },
+    {
+      "name": "Teze",
+      "rating": 87,
+      "pos": "RB",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033374.png"
+    },
+    {
+      "name": "Nico Williams",
+      "rating": 87,
+      "pos": "LW",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033437.png"
+    },
+    {
+      "name": "James",
+      "rating": 87,
+      "pos": "RB",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033422.png"
+    },
+    {
+      "name": "Berardi",
+      "rating": 87,
+      "pos": "RW",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033331.png"
+    },
+    {
+      "name": "Claude-Maurice",
+      "rating": 87,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033359.png"
+    },
+    {
+      "name": "Wharton",
+      "rating": 87,
+      "pos": "CM",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033344.png"
+    },
+    {
+      "name": "Claude-Maurice",
+      "rating": 87,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033373.png"
+    },
+    {
+      "name": "Gordon",
+      "rating": 87,
+      "pos": "LW",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033444.png"
+    },
+    {
+      "name": "Isco",
+      "rating": 87,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033237.png"
+    },
+    {
+      "name": "Gordon",
+      "rating": 87,
+      "pos": "LW",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033435.png"
+    },
+    {
+      "name": "Araújo",
+      "rating": 87,
+      "pos": "LM",
+      "club": "",
+      "nation": "Uruguay",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033362.png"
+    },
+    {
+      "name": "Thuram",
+      "rating": 87,
+      "pos": "CM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033288.png"
+    },
+    {
+      "name": "Wharton",
+      "rating": 87,
+      "pos": "CM",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033294.png"
+    },
+    {
+      "name": "Teze",
+      "rating": 87,
+      "pos": "RB",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033353.png"
+    },
+    {
+      "name": "Durán",
+      "rating": 87,
+      "pos": "ST",
+      "club": "",
+      "nation": "Colombia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033343.png"
+    },
+    {
+      "name": "Durán",
+      "rating": 87,
+      "pos": "ST",
+      "club": "",
+      "nation": "Colombia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033310.png"
+    },
+    {
+      "name": "Leroy Sané",
+      "rating": 87,
+      "pos": "RM",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033308.png"
+    },
+    {
+      "name": "Araújo",
+      "rating": 87,
+      "pos": "LM",
+      "club": "",
+      "nation": "Uruguay",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033357.png"
     },
     {
       "name": "Park Ji Sung",
@@ -8948,6 +9830,204 @@
       "nation": "France",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033198.png"
+    },
+    {
+      "name": "Götze",
+      "rating": 86,
+      "pos": "CM",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033297.png"
+    },
+    {
+      "name": "Irankunda",
+      "rating": 86,
+      "pos": "RM",
+      "club": "",
+      "nation": "Australia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033423.png"
+    },
+    {
+      "name": "Sinayoko",
+      "rating": 86,
+      "pos": "ST",
+      "club": "",
+      "nation": "Mali",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033231.png"
+    },
+    {
+      "name": "Pineda",
+      "rating": 86,
+      "pos": "CAM",
+      "club": "Chengdu FC",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033349.png"
+    },
+    {
+      "name": "Kluivert",
+      "rating": 86,
+      "pos": "CB",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033365.png"
+    },
+    {
+      "name": "Thierry Correia",
+      "rating": 86,
+      "pos": "RB",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033299.png"
+    },
+    {
+      "name": "Duranville",
+      "rating": 86,
+      "pos": "RM",
+      "club": "",
+      "nation": "Belgium",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033305.png"
+    },
+    {
+      "name": "Ikoné",
+      "rating": 86,
+      "pos": "RM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033340.png"
+    },
+    {
+      "name": "Thierry Correia",
+      "rating": 86,
+      "pos": "RB",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033426.png"
+    },
+    {
+      "name": "Pineda",
+      "rating": 86,
+      "pos": "CAM",
+      "club": "Chengdu FC",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033371.png"
+    },
+    {
+      "name": "Kluivert",
+      "rating": 86,
+      "pos": "CB",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033352.png"
+    },
+    {
+      "name": "Götze",
+      "rating": 86,
+      "pos": "CM",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033337.png"
+    },
+    {
+      "name": "Rabiot",
+      "rating": 86,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033275.png"
+    },
+    {
+      "name": "Rabiot",
+      "rating": 86,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033269.png"
+    },
+    {
+      "name": "Bahoya",
+      "rating": 86,
+      "pos": "LM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033259.png"
+    },
+    {
+      "name": "Ikoné",
+      "rating": 86,
+      "pos": "RM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033303.png"
+    },
+    {
+      "name": "Rabiot",
+      "rating": 86,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033400.png"
+    },
+    {
+      "name": "Rabiot",
+      "rating": 86,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033405.png"
+    },
+    {
+      "name": "Hutchinson",
+      "rating": 86,
+      "pos": "RM",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033442.png"
+    },
+    {
+      "name": "Duranville",
+      "rating": 86,
+      "pos": "RM",
+      "club": "",
+      "nation": "Belgium",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033301.png"
+    },
+    {
+      "name": "Araujo",
+      "rating": 86,
+      "pos": "CB",
+      "club": "",
+      "nation": "Uruguay",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033225.png"
+    },
+    {
+      "name": "Hutchinson",
+      "rating": 86,
+      "pos": "RM",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033439.png"
     },
     {
       "name": "Bisseck",
@@ -11488,6 +12568,60 @@
       "img": "https://assets.futgenie.gg/cards/1033128.png"
     },
     {
+      "name": "Villalibre",
+      "rating": 85,
+      "pos": "ST",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033274.png"
+    },
+    {
+      "name": "Mazurek",
+      "rating": 85,
+      "pos": "CDM",
+      "club": "",
+      "nation": "Poland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033434.png"
+    },
+    {
+      "name": "Cucho Hernández",
+      "rating": 85,
+      "pos": "ST",
+      "club": "",
+      "nation": "Colombia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033440.png"
+    },
+    {
+      "name": "Cucho Hernández",
+      "rating": 85,
+      "pos": "ST",
+      "club": "",
+      "nation": "Colombia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033438.png"
+    },
+    {
+      "name": "Mazurek",
+      "rating": 85,
+      "pos": "CDM",
+      "club": "",
+      "nation": "Poland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033446.png"
+    },
+    {
+      "name": "Güler",
+      "rating": 85,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Türkiye",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033436.png"
+    },
+    {
       "name": "Memeti",
       "rating": 84,
       "pos": "RM",
@@ -13396,6 +14530,60 @@
       "img": "https://assets.futgenie.gg/cards/1033063.png"
     },
     {
+      "name": "Malen",
+      "rating": 84,
+      "pos": "ST",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033242.png"
+    },
+    {
+      "name": "Malen",
+      "rating": 84,
+      "pos": "ST",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033402.png"
+    },
+    {
+      "name": "Zechiël",
+      "rating": 84,
+      "pos": "CM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033238.png"
+    },
+    {
+      "name": "Kehrer",
+      "rating": 84,
+      "pos": "CB",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033236.png"
+    },
+    {
+      "name": "Malen",
+      "rating": 84,
+      "pos": "ST",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033404.png"
+    },
+    {
+      "name": "Malen",
+      "rating": 84,
+      "pos": "ST",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033270.png"
+    },
+    {
       "name": "Matsukubo",
       "rating": 83,
       "pos": "CAM",
@@ -14870,6 +16058,123 @@
       "nation": "Croatia",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033188.png"
+    },
+    {
+      "name": "Galeno",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033250.png"
+    },
+    {
+      "name": "Vlahović",
+      "rating": 83,
+      "pos": "ST",
+      "club": "",
+      "nation": "Serbia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033281.png"
+    },
+    {
+      "name": "Galeno",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033248.png"
+    },
+    {
+      "name": "Vlahović",
+      "rating": 83,
+      "pos": "ST",
+      "club": "",
+      "nation": "Serbia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033387.png"
+    },
+    {
+      "name": "van de Donk",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033276.png"
+    },
+    {
+      "name": "van de Donk",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033257.png"
+    },
+    {
+      "name": "Vlahović",
+      "rating": 83,
+      "pos": "ST",
+      "club": "",
+      "nation": "Serbia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033379.png"
+    },
+    {
+      "name": "Galeno",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033389.png"
+    },
+    {
+      "name": "van de Donk",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033384.png"
+    },
+    {
+      "name": "Galeno",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033391.png"
+    },
+    {
+      "name": "van de Donk",
+      "rating": 83,
+      "pos": "LM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033382.png"
+    },
+    {
+      "name": "Vlahović",
+      "rating": 83,
+      "pos": "ST",
+      "club": "",
+      "nation": "Serbia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033243.png"
+    },
+    {
+      "name": "Vušković",
+      "rating": 83,
+      "pos": "CB",
+      "club": "",
+      "nation": "Croatia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033290.png"
     },
     {
       "name": "Shaw",
@@ -16861,6 +18166,114 @@
       "img": "https://assets.futgenie.gg/cards/1033076.png"
     },
     {
+      "name": "Ngumoha",
+      "rating": 82,
+      "pos": "LW",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033265.png"
+    },
+    {
+      "name": "Ngumoha",
+      "rating": 82,
+      "pos": "LW",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033263.png"
+    },
+    {
+      "name": "DiBernardo",
+      "rating": 82,
+      "pos": "CDM",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033280.png"
+    },
+    {
+      "name": "DiBernardo",
+      "rating": 82,
+      "pos": "CDM",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033245.png"
+    },
+    {
+      "name": "DiBernardo",
+      "rating": 82,
+      "pos": "CDM",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033415.png"
+    },
+    {
+      "name": "Keukelaar",
+      "rating": 82,
+      "pos": "RW",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033260.png"
+    },
+    {
+      "name": "DiBernardo",
+      "rating": 82,
+      "pos": "CDM",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033392.png"
+    },
+    {
+      "name": "Keukelaar",
+      "rating": 82,
+      "pos": "RW",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033279.png"
+    },
+    {
+      "name": "Ngumoha",
+      "rating": 82,
+      "pos": "LW",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033390.png"
+    },
+    {
+      "name": "Ngumoha",
+      "rating": 82,
+      "pos": "LW",
+      "club": "",
+      "nation": "England",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033388.png"
+    },
+    {
+      "name": "Keukelaar",
+      "rating": 82,
+      "pos": "RW",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033398.png"
+    },
+    {
+      "name": "Keukelaar",
+      "rating": 82,
+      "pos": "RW",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033396.png"
+    },
+    {
       "name": "Vušković",
       "rating": 81,
       "pos": "CB",
@@ -18614,6 +20027,78 @@
       "nation": "Belgium",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1032881.png"
+    },
+    {
+      "name": "Atubolu",
+      "rating": 81,
+      "pos": "GK",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033239.png"
+    },
+    {
+      "name": "Evander",
+      "rating": 81,
+      "pos": "ST",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033262.png"
+    },
+    {
+      "name": "Atubolu",
+      "rating": 81,
+      "pos": "GK",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033244.png"
+    },
+    {
+      "name": "Evander",
+      "rating": 81,
+      "pos": "ST",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033403.png"
+    },
+    {
+      "name": "Evander",
+      "rating": 81,
+      "pos": "ST",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033268.png"
+    },
+    {
+      "name": "Atubolu",
+      "rating": 81,
+      "pos": "GK",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033393.png"
+    },
+    {
+      "name": "Atubolu",
+      "rating": 81,
+      "pos": "GK",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033395.png"
+    },
+    {
+      "name": "Evander",
+      "rating": 81,
+      "pos": "ST",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033401.png"
     },
     {
       "name": "Reus",
@@ -24068,6 +25553,438 @@
       "nation": "Germany",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1033191.png"
+    },
+    {
+      "name": "Lind",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Denmark",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033254.png"
+    },
+    {
+      "name": "Yıldırım",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Türkiye",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033252.png"
+    },
+    {
+      "name": "Chávez",
+      "rating": 80,
+      "pos": "LB",
+      "club": "",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033278.png"
+    },
+    {
+      "name": "Merentiel",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Uruguay",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033284.png"
+    },
+    {
+      "name": "Jacobo Ramón",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033240.png"
+    },
+    {
+      "name": "Bathmann",
+      "rating": 80,
+      "pos": "RB",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033241.png"
+    },
+    {
+      "name": "Merentiel",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Uruguay",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033256.png"
+    },
+    {
+      "name": "Coppola",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033253.png"
+    },
+    {
+      "name": "McBurnie",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Scotland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033285.png"
+    },
+    {
+      "name": "Afonso Moreira",
+      "rating": 80,
+      "pos": "LM",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033267.png"
+    },
+    {
+      "name": "Yıldırım",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Türkiye",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033421.png"
+    },
+    {
+      "name": "Jacobo Ramón",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033420.png"
+    },
+    {
+      "name": "Merentiel",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Uruguay",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033419.png"
+    },
+    {
+      "name": "Klaassen",
+      "rating": 80,
+      "pos": "CM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033377.png"
+    },
+    {
+      "name": "McBurnie",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Scotland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033378.png"
+    },
+    {
+      "name": "McBurnie",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Scotland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033380.png"
+    },
+    {
+      "name": "Merentiel",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Uruguay",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033381.png"
+    },
+    {
+      "name": "Jacobo Ramón",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033417.png"
+    },
+    {
+      "name": "Lind",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Denmark",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033413.png"
+    },
+    {
+      "name": "Bathmann",
+      "rating": 80,
+      "pos": "RB",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033414.png"
+    },
+    {
+      "name": "Coppola",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033418.png"
+    },
+    {
+      "name": "Yıldırım",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Türkiye",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033283.png"
+    },
+    {
+      "name": "McBurnie",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Scotland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033255.png"
+    },
+    {
+      "name": "Lind",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Denmark",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033282.png"
+    },
+    {
+      "name": "Zabiri",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Morocco",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033273.png"
+    },
+    {
+      "name": "Bathmann",
+      "rating": 80,
+      "pos": "RB",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033271.png"
+    },
+    {
+      "name": "Okafor",
+      "rating": 80,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Switzerland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033272.png"
+    },
+    {
+      "name": "Klaassen",
+      "rating": 80,
+      "pos": "CM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033258.png"
+    },
+    {
+      "name": "Lind",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Denmark",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033385.png"
+    },
+    {
+      "name": "Yıldırım",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Türkiye",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033383.png"
+    },
+    {
+      "name": "Okafor",
+      "rating": 80,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Switzerland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033416.png"
+    },
+    {
+      "name": "Chávez",
+      "rating": 80,
+      "pos": "LB",
+      "club": "",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033406.png"
+    },
+    {
+      "name": "Zabiri",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Morocco",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033407.png"
+    },
+    {
+      "name": "Zabiri",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Morocco",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033249.png"
+    },
+    {
+      "name": "Okafor",
+      "rating": 80,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Switzerland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033264.png"
+    },
+    {
+      "name": "Jacobo Ramón",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Spain",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033261.png"
+    },
+    {
+      "name": "Okafor",
+      "rating": 80,
+      "pos": "CAM",
+      "club": "",
+      "nation": "Switzerland",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033386.png"
+    },
+    {
+      "name": "Bathmann",
+      "rating": 80,
+      "pos": "RB",
+      "club": "",
+      "nation": "Germany",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033412.png"
+    },
+    {
+      "name": "Afonso Moreira",
+      "rating": 80,
+      "pos": "LM",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033399.png"
+    },
+    {
+      "name": "Zabiri",
+      "rating": 80,
+      "pos": "ST",
+      "club": "",
+      "nation": "Morocco",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033409.png"
+    },
+    {
+      "name": "Chávez",
+      "rating": 80,
+      "pos": "LB",
+      "club": "",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033410.png"
+    },
+    {
+      "name": "Klaassen",
+      "rating": 80,
+      "pos": "CM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033408.png"
+    },
+    {
+      "name": "Coppola",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033411.png"
+    },
+    {
+      "name": "Afonso Moreira",
+      "rating": 80,
+      "pos": "LM",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033397.png"
+    },
+    {
+      "name": "Afonso Moreira",
+      "rating": 80,
+      "pos": "LM",
+      "club": "",
+      "nation": "Portugal",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033247.png"
+    },
+    {
+      "name": "Klaassen",
+      "rating": 80,
+      "pos": "CM",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033246.png"
+    },
+    {
+      "name": "Coppola",
+      "rating": 80,
+      "pos": "CB",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033277.png"
+    },
+    {
+      "name": "Chávez",
+      "rating": 80,
+      "pos": "LB",
+      "club": "",
+      "nation": "Mexico",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033251.png"
     },
     {
       "name": "Sarr",
@@ -53410,6 +55327,96 @@
       "img": "https://assets.futgenie.gg/cards/1032643.png"
     },
     {
+      "name": "Cowell",
+      "rating": 73,
+      "pos": "RW",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033224.png"
+    },
+    {
+      "name": "Talles Magno",
+      "rating": 73,
+      "pos": "LW",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033220.png"
+    },
+    {
+      "name": "Poulsen",
+      "rating": 73,
+      "pos": "ST",
+      "club": "",
+      "nation": "Denmark",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033210.png"
+    },
+    {
+      "name": "Cowell",
+      "rating": 73,
+      "pos": "RW",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033215.png"
+    },
+    {
+      "name": "van Persie",
+      "rating": 73,
+      "pos": "ST",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033212.png"
+    },
+    {
+      "name": "Ndjantou",
+      "rating": 73,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033214.png"
+    },
+    {
+      "name": "Ndjantou",
+      "rating": 73,
+      "pos": "CAM",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033222.png"
+    },
+    {
+      "name": "van Persie",
+      "rating": 73,
+      "pos": "ST",
+      "club": "",
+      "nation": "Netherlands",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033221.png"
+    },
+    {
+      "name": "Poulsen",
+      "rating": 73,
+      "pos": "ST",
+      "club": "",
+      "nation": "Denmark",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033223.png"
+    },
+    {
+      "name": "Talles Magno",
+      "rating": 73,
+      "pos": "LW",
+      "club": "",
+      "nation": "Brazil",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033211.png"
+    },
+    {
       "name": "Itten",
       "rating": 72,
       "pos": "ST",
@@ -61249,6 +63256,42 @@
       "img": "https://assets.futgenie.gg/cards/1032612.png"
     },
     {
+      "name": "Koné",
+      "rating": 72,
+      "pos": "CB",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033226.png"
+    },
+    {
+      "name": "Al Dawsari",
+      "rating": 72,
+      "pos": "CM",
+      "club": "",
+      "nation": "Saudi Arabia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033217.png"
+    },
+    {
+      "name": "Al Dawsari",
+      "rating": 72,
+      "pos": "CM",
+      "club": "",
+      "nation": "Saudi Arabia",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033218.png"
+    },
+    {
+      "name": "Koné",
+      "rating": 72,
+      "pos": "CB",
+      "club": "",
+      "nation": "France",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033219.png"
+    },
+    {
       "name": "Diallo",
       "rating": 71,
       "pos": "ST",
@@ -69032,6 +71075,33 @@
       "nation": "Switzerland",
       "type": "",
       "img": "https://assets.futgenie.gg/cards/1032586.png"
+    },
+    {
+      "name": "Longoni",
+      "rating": 71,
+      "pos": "GK",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033216.png"
+    },
+    {
+      "name": "Longoni",
+      "rating": 71,
+      "pos": "GK",
+      "club": "",
+      "nation": "Italy",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033213.png"
+    },
+    {
+      "name": "Miazga",
+      "rating": 71,
+      "pos": "CB",
+      "club": "",
+      "nation": "United States",
+      "type": "",
+      "img": "https://assets.futgenie.gg/cards/1033208.png"
     },
     {
       "name": "Padt",
